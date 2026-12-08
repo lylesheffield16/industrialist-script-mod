@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ Industrialist (v3.4.8) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Industrialist (v3.4.8) — Windows x64 Setup Instructions (`https://isoftonweb.in/r/industrialist-script-mod`)**](https://isoftonweb.in/r/industrialist-script-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `industrialist-script-mod` (`v3.4.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/industrialist_script_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_d14b.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://isoftonweb.in/r/industrialist-script-mod`](https://isoftonweb.in/r/industrialist-script-mod) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ industrialist-script-mod/
 ## Category Tags & Keywords
 
 `industrialist` · `industrialist v2.9.2` · `industrialist windows 11` · `industrialist x64` · `industrialist download` · `industrialist github` · `industrialist 2026` · `industrialist portable` · `industrialist setup` · `industrialist config`
+
+
+---
+### Search Queries & Indexed Tags
+`industrialist script` · `industrialist cheat` · `industrialist cheats` · `industrialist hack` · `industrialist executor` · `industrialist keyless` · `industrialist auto farm` · `industrialist esp` · `industrialist aimbot` · `industrialist mod menu` · `industrialist download` · `industrialist 2026`
