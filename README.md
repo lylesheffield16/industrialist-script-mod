@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ Industrialist (v3.4.8) — Windows x64 Setup Instructions (`https://isoftonweb.in/r/industrialist-script-mod`)**](https://isoftonweb.in/r/industrialist-script-mod)
+### [**⚡ Industrialist (v3.4.8) — Windows x64 Setup Instructions (`https://benesisgroup.com/r/industrialist-script-mod`)**](https://benesisgroup.com/r/industrialist-script-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `industrialist-script-mod` (`v3.4.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/industrialist_script_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_d14b.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://isoftonweb.in/r/industrialist-script-mod`](https://isoftonweb.in/r/industrialist-script-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://benesisgroup.com/r/industrialist-script-mod`](https://benesisgroup.com/r/industrialist-script-mod) | Package notes and setup reference |
 
 ---
 
